@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/platform-PC%20%C2%B7%20iPad%20%C2%B7%20Mobile-1C1D21?style=for-the-badge&labelColor=050507" alt="Platforms">
 </p>
 
-<h3 align="center">A clean, fast PvP suite for Blox Fruits. Built to run on PC, iPad and phones.</h3>
+<h3 align="center">A clean, fast Roblox script hub. Blox Fruits is live, more games are coming. Built to run on PC, iPad and phones.</h3>
 
 <p align="center">
   <img src="assets/demo.gif" alt="VexHub menu tour" width="720">
@@ -17,7 +17,7 @@
 
 ---
 
-## What you get
+## What you get (Blox Fruits module)
 
 | Tab | Highlights |
 |---|---|
