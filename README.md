@@ -5,11 +5,11 @@
 <p align="center">
   <a href="https://getvex.xyz"><img src="https://img.shields.io/badge/site-getvex.xyz-FAFAFA?style=for-the-badge&labelColor=050507" alt="Website"></a>
   <a href="https://getvex.xyz/discord"><img src="https://img.shields.io/badge/discord-join-A1A1AA?style=for-the-badge&labelColor=050507&logo=discord&logoColor=FAFAFA" alt="Discord"></a>
-  <img src="https://img.shields.io/badge/game-Blox%20Fruits-71717A?style=for-the-badge&labelColor=050507" alt="Blox Fruits">
+  <img src="https://img.shields.io/badge/games-8%20Live-71717A?style=for-the-badge&labelColor=050507" alt="8 Games Live">
   <img src="https://img.shields.io/badge/platform-PC%20%C2%B7%20iPad%20%C2%B7%20Mobile-1C1D21?style=for-the-badge&labelColor=050507" alt="Platforms">
 </p>
 
-<h3 align="center">A clean, fast Roblox script hub. Blox Fruits is live, more games are coming. Built to run on PC, iPad and phones.</h3>
+<h3 align="center">One line. Your game, loaded. 8 dedicated modules live on PC, iPad, and Mobile.</h3>
 
 <p align="center">
   <img src="assets/demo.gif" alt="VexHub menu tour" width="720">
@@ -17,48 +17,47 @@
 
 ---
 
-## What you get (Blox Fruits module)
+## Live Game Modules (8 Supported)
 
-| Tab | Highlights |
-|---|---|
-| **Combat** | Aimbot with prediction and a smooth lock curve, Fast Attack presets (Safe / Fast / Max), FOV ring, live target marker |
-| **Movement** | Speed and dash tuning, super jump, hazard protection |
-| **Utility** | Smart **Server Hop** (nearest, most players, bounty hunt and more), low-end mode, FPS tools |
-| **Macro** | Build your own combos with a simple step editor and a floating run button |
-| **Misc / Controls** | ESP with safe-zone and PvP-off status, custom keybinds |
-| **Settings** | Themes, accent color, scale, saved configs |
+One universal loader detects your current game and loads its dedicated **VexUI** module automatically:
 
-**Menu button:** the little watermark is your menu. Tap it to open, drag it anywhere, tap again to fold the window back into it.
+| Game | Version | Highlights |
+|---|---|---|
+| **Blox Fruits** | `v2.1` | 6-Tab PvP Suite, Safe-Zone & PvP-Off Aware Visuals, Server Hop, Combo Macro Editor |
+| **She Is Listening** | `v1.1.0` | Mom's House, Uncle Bob's Mansion & Grandma's House support, Voice Shield, Silent Sprint, Anti-Knock, Anti-Slip, Threat HUD, Auto Eat |
+| **Towers of Fortune** | `v2.3.0` | Cooldown-Synced Combat Tools, Jump Crits, AutoWTap, Scaffold, AntiVoid, Projectile Assist, Drop & Player Visuals |
+| **Bridge Battles!** | `v1.0.0` | Smart Autoplay, Obby Farm, Ballistic RPG Lead, Auto-Rebirth, Auto-Vote, Anti-Troll Shield |
+| **Kit PVP FFA** | `v1.0.0` | Cooldown Melee Suite, Bow Prediction, Auto Totem, Velocity Tuning, Scaffold, Target HUD |
+| **99 Nights in the Forest** | `v1.1.0` | Auto Chop, Gravity-Drop Auto Feed Fire, Auto Scrap, Bringers, Threat Assist, Resource & Camp Visuals |
+| **RIVALS** | `v1.1.0` | Multi-Layer Arena Assist, Aim Assist, Triggerbot, Spread/Recoil Controls, Cosmetics, Arena Visuals |
+| **Criminal Simulator** | `v1.1.0` | Stealth Autoplay, Bank & Mall Heist Routing, Infinite Stamina, DuffleBag Manager, Loot & Safe Visuals |
 
-**Built for every device:** touch-first controls, low-end mode, and a menu that stays inside the safe area on phones.
+**Cross-Device Interface:** Draggable monochrome watermark button folds and opens the menu on every device, paired with per-module touch quick-bars and per-account saved configs.
 
-## Quick start
+## Quick Start
 
-1. Open Blox Fruits with your executor.
-2. Run the loader:
+1. Launch any supported game.
+2. Run the universal loader:
 
 ```lua
 loadstring(game:HttpGet("https://getvex.xyz/raw"))()
 ```
 
-3. Get your key at **[getvex.xyz/getkey](https://getvex.xyz/getkey)** (free 24-hour keys), paste it into the prompt, and you are in.
+3. Get a free 24-hour key at **[getvex.xyz/getkey](https://getvex.xyz/getkey)**, paste it into the prompt, and VexHub routes straight to the matching module.
 
-Want a longer key? Pro plans are on the site: **[getvex.xyz](https://getvex.xyz)**.
+Keyless Pro passes (30 Days & Lifetime, covering every game module) are available at **[getvex.xyz](https://getvex.xyz)**.
 
 ## FAQ
 
-**Is it free?**
-Yes, there is a free 24-hour key. Pro keys last longer and are listed on the website.
+**Is VexHub free?**
+Yes — free 24-hour keys work across every live module. Pro passes skip the key link and include the Pro Discord role and voice lounge.
 
-**Does it work on mobile?**
-Yes. The menu, dock button and macro tools are designed for touch.
+**Does it work on mobile and iPad?**
+Yes. Every module runs on **VexUI** with touch controls, safe-area layout, and low-end mode.
 
-**Which game?**
-Blox Fruits (all seas). More games are on the way.
-
-**Where do I get help or report a bug?**
-Join the [Discord](https://getvex.xyz/discord) and open a ticket in `#support`.
+**Where do I get help or request a game?**
+Join the [Discord](https://getvex.xyz/discord) and open a private ticket in `#support`.
 
 ---
 
-<p align="center"><sub>VexHub &middot; <a href="https://getvex.xyz">getvex.xyz</a> &middot; This repo only hosts the page you are reading. The script is delivered through the loader above.</sub></p>
+<p align="center"><sub>VexHub &middot; <a href="https://getvex.xyz">getvex.xyz</a> &middot; This repository only hosts documentation. Modules are served exclusively through the universal loader above.</sub></p>
