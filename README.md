@@ -5,11 +5,11 @@
 <p align="center">
   <a href="https://getvex.xyz"><img src="https://img.shields.io/badge/site-getvex.xyz-FAFAFA?style=for-the-badge&labelColor=050507" alt="Website"></a>
   <a href="https://getvex.xyz/discord"><img src="https://img.shields.io/badge/discord-join-A1A1AA?style=for-the-badge&labelColor=050507&logo=discord&logoColor=FAFAFA" alt="Discord"></a>
-  <img src="https://img.shields.io/badge/games-8%20%2B%20Universal-71717A?style=for-the-badge&labelColor=050507" alt="8 Games + Universal Live">
+  <img src="https://img.shields.io/badge/games-9%20%2B%20Universal-71717A?style=for-the-badge&labelColor=050507" alt="9 Games + Universal Live">
   <img src="https://img.shields.io/badge/platform-PC%20%C2%B7%20iPad%20%C2%B7%20Mobile-1C1D21?style=for-the-badge&labelColor=050507" alt="Platforms">
 </p>
 
-<h3 align="center">One line. Any game, loaded. 8 dedicated game modules + Universal Suite live on PC, iPad, and Mobile.</h3>
+<h3 align="center">One line. Any game, loaded. 9 dedicated game modules + Universal Suite live on PC, iPad, and Mobile.</h3>
 
 <p align="center">
   <img src="assets/demo.gif" alt="VexHub menu tour" width="720">
@@ -17,7 +17,7 @@
 
 ---
 
-## Live Modules (8 Dedicated Games + Universal Fallback)
+## Live Modules (9 Dedicated Games + Universal Fallback)
 
 One universal loader detects your current game and loads its dedicated **VexUI** module automatically — and falls back to **Universal Suite v1.0.0** in every other experience. Full per-module breakdowns and screenshots live at **[getvex.xyz](https://getvex.xyz)** and **[getvex.xyz/changelog](https://getvex.xyz/changelog)**:
 
@@ -32,6 +32,7 @@ One universal loader detects your current game and loads its dedicated **VexUI**
 | [**99 Nights in the Forest**](https://getvex.xyz/modules/99nights) | `v1.1.0` | Auto Chop, Gravity-Drop Auto Feed Fire, Auto Scrap, Bringers, Threat Assist, Resource & Camp Visuals |
 | [**RIVALS**](https://getvex.xyz/modules/rivals) | `v1.1.0` | Multi-Layer Arena Assist, Aim Assist, Triggerbot, Spread/Recoil Controls, Cosmetics, Arena Visuals |
 | [**Criminal Simulator**](https://getvex.xyz/modules/criminalsim) | `v1.1.0` | Stealth Autoplay, Bank & Mall Heist Routing, Infinite Stamina, DuffleBag Manager, Loot & Safe Visuals |
+| [**Blue Lock Farm**](https://getvex.xyz/modules/bluelockfarm) | `v1.0.0` | Remote Crate Sell, Free Auto-Conveyor Roller & Buyer, Obby/Turkey/Token Snipers, Auto Grade & Trait Rerollers, Remote Infinity Tower, Perfect Tournament QTE & Station Teleports |
 
 **Cross-Device Interface:** Draggable monochrome watermark button folds and opens the menu on every device, paired with per-module touch quick-bars and per-account saved configs.
 
