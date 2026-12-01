@@ -5,11 +5,11 @@
 <p align="center">
   <a href="https://getvex.xyz"><img src="https://img.shields.io/badge/site-getvex.xyz-FAFAFA?style=for-the-badge&labelColor=050507" alt="Website"></a>
   <a href="https://getvex.xyz/discord"><img src="https://img.shields.io/badge/discord-join-A1A1AA?style=for-the-badge&labelColor=050507&logo=discord&logoColor=FAFAFA" alt="Discord"></a>
-  <img src="https://img.shields.io/badge/games-10%20%2B%20Universal-71717A?style=for-the-badge&labelColor=050507" alt="10 Games + Universal Live">
+  <img src="https://img.shields.io/badge/games-12%20%2B%20Universal-71717A?style=for-the-badge&labelColor=050507" alt="12 Games + Universal Live">
   <img src="https://img.shields.io/badge/platform-PC%20%C2%B7%20iPad%20%C2%B7%20Mobile-1C1D21?style=for-the-badge&labelColor=050507" alt="Platforms">
 </p>
 
-<h3 align="center">One line. Any game, loaded. 10 dedicated game modules + Universal Suite live on PC, iPad, and Mobile.</h3>
+<h3 align="center">One line. Any game, loaded. 12 dedicated game modules + Universal Suite live on PC, iPad, and Mobile.</h3>
 
 <p align="center">
   <img src="assets/demo.gif" alt="VexHub menu tour" width="720">
@@ -17,7 +17,7 @@
 
 ---
 
-## Live Modules (10 Dedicated Games + Universal Fallback)
+## Live Modules (12 Dedicated Games + Universal Fallback)
 
 One universal loader detects your current game and loads its dedicated **VexUI** module automatically — and falls back to **Universal Suite v1.0.0** in every other experience. Full per-module breakdowns and screenshots live at **[getvex.xyz](https://getvex.xyz)** and **[getvex.xyz/changelog](https://getvex.xyz/changelog)**:
 
@@ -34,6 +34,8 @@ One universal loader detects your current game and loads its dedicated **VexUI**
 | [**Criminal Simulator**](https://getvex.xyz/modules/criminalsim) | `v1.1.0` | Stealth Autoplay, Bank & Mall Heist Routing, Infinite Stamina, DuffleBag Manager, Loot & Safe Visuals |
 | [**Blue Lock Farm**](https://getvex.xyz/modules/bluelockfarm) | `v1.0.0` | Remote Crate Sell, Free Auto-Conveyor Roller & Buyer, Obby/Turkey/Token Snipers, Auto Grade & Trait Rerollers, Remote Infinity Tower, Perfect Tournament QTE & Station Teleports |
 | [**Practical Basketball**](https://getvex.xyz/modules/practicalbasketball) | `v1.0.0` | Ping-Compensated Auto Green (All 12 Meters + No-Meter Boost), Auto Guard/Contest/Steal/Rebound, Dribble Combo Macros, Silent Inf Stamina, Max Physicals (99) & Player/Ball ESP across all 15 sub-places |
+| [**100 Miles Down the River**](https://getvex.xyz/modules/river) | `v1.0.0` | Auto Paddle & Steer (Rock Avoidance), Auto Build/Extinguish/Repair Raft, Auto Embers, Auto Chop, Auto Fish, Supply Chests, PvE Creature Aura & World ESP |
+| [**Volley Bomb**](https://getvex.xyz/modules/volleybomb) | `v1.0.0` | Auto Play Engine (Positioning, Jump Spike, Bump & Dive Saves), Smart Silent Aim, Auto Ability, Ball Trajectory & Landing Ring, Bounty ESP & Auto Daily/Spin across all 7 places |
 
 **Cross-Device Interface:** Draggable monochrome watermark button folds and opens the menu on every device, paired with per-module touch quick-bars and per-account saved configs.
 
